@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="[ссылка_на_твою_картинку.jpg](https://i.pinimg.com/736x/29/1a/f8/291af81f3d938c469d5e15b9891e62a6.jpg)" alt="мем" width="100%">
+      <img src="https://github.com/SteamCrow67/SteamCrow67/blob/main/Aria.jpg?raw=true" alt="мем" width="100%">
     </td>
     <td width="50%">
       <h3>Обо мне:</h3>
