@@ -14,7 +14,11 @@
     </td>
   </tr>
 </table>
+🐍 Snake Game
 
+![snake](https://raw.githubusercontent.com/SteamCrow67/SteamCrow67/output/github-snake.svg)
+
+---
 <!--
 **SteamCrow67/SteamCrow67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
