@@ -16,7 +16,7 @@
 </table>
 🐍 Snake Game
 
-![snake](https://raw.githubusercontent.com/SteamCrow67/SteamCrow67/output/github-snake.svg)
+![snake](https://raw.githubusercontent.com/SteamCrow67/SteamCrow67/output/snake.gif)
 
 ---
 <!--
