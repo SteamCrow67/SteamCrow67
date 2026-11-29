@@ -16,7 +16,7 @@
 </table>
 🐍 Snake Game
 
-![Snake animation](https://raw.githubusercontent.com/wdyw-o/wdyw-o/output/github-contribution-grid-snake.gif)
+![Snake animation](https://raw.githubusercontent.com/SteamCrow67/SteamCrow67/output/github-contribution-grid-snake.gif)
 
 ---
 <!--
