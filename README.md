@@ -14,7 +14,8 @@
     </td>
   </tr>
 </table>
-🐍 Snake Game
+
+# 🐍 Snake Game
 
 ![Snake animation](https://raw.githubusercontent.com/SteamCrow67/SteamCrow67/output/github-contribution-grid-snake.gif)
 
